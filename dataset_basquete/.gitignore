@@ -1,0 +1,12 @@
+# Ignorar o ambiente virtual
+venv/
+.venv/
+
+# Ignorar os arquivos pesados de Inteligência Artificial e vídeos
+*.pt
+*.yaml
+*.mp4
+*.zip
+
+# Ignorar os resultados gerados localmente (as pastas de fotos e vídeos salvos)
+notebooks/runs/
